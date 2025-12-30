@@ -107,6 +107,19 @@ Starting with version 2025.3, PyCharm users can enable native ty support in the 
 
 For more information, refer to [PyCharm documentation](https://www.jetbrains.com/help/pycharm/lsp-tools.html#ty).
 
+## Helix
+
+For Helix 25.07+, ty should be enabled by default, alongside Ruff, jedi and pylsp.
+You can disable other servers and just keep e.g. Ruff and ty by explicitly listing out the servers you want to keep in the `languages.toml` file:
+
+```toml
+[[language]]
+name = "python"
+language-servers = ["ty", "ruff"]
+```
+
+More information in [Helix's documentation](https://docs.helix-editor.com/languages.html).
+
 ## Other editors
 
 ty can be used with any editor that supports the [language server
